@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mov</title>
+</head>
+
+<body>
+  <main>
+    <h1>Mov</h1>
+    <p>Mentoria em desenvolvimento humano</p>
+    <button id="testar" type="button">Testar página</button>
+    <p id="resultado" role="status"></p>
+  </main>
+
+  <script>
+    document.querySelector('#testar').addEventListener('click', () => {
+      document.querySelector('#resultado').textContent = 'Tudo funcionando!';
+    });
+  </script>
+</body>
+
+</html>
