@@ -1,25 +1,15 @@
 <!doctype html>
 <html lang="pt-BR">
-
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mov</title>
-</head>
-
-<body>
-  <main>
-    <h1>Mov</h1>
-    <p>Mentoria em desenvolvimento humano</p>
-    <button id="testar" type="button">Testar página</button>
-    <p id="resultado" role="status"></p>
-  </main>
-
-  <script>
-    document.querySelector('#testar').addEventListener('click', () => {
-      document.querySelector('#resultado').textContent = 'Tudo funcionando!';
-    });
-  </script>
-</body>
-
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1b1e1b" />
+    <title>Mov · Mentoria em desenvolvimento humano</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <main id="app"><p>Carregando Mov…</p></main>
+    <div id="notice" role="status" aria-live="polite"></div>
+  </body>
 </html>

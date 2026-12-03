@@ -1,0 +1,14 @@
+{
+  "name": "mov-mentoria",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "coach": "node --env-file-if-exists=.env coach.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
